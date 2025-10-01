@@ -11,9 +11,11 @@
   "devDependencies": {
     "@types/three": "^0.180.0",
     "typescript": "~5.8.3",
-    "vite": "^7.1.7"
+    "vite": "^7.1.7",
+    "vite-tsconfig-paths": "^5.1.4"
   },
   "dependencies": {
+    "@huggingface/transformers": "^3.7.4",
     "three": "^0.180.0"
   }
 }

@@ -5,8 +5,8 @@ import { GUI } from 'three/addons/libs/lil-gui.module.min.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-import { ResourceTracker } from './resourceTracker';
-import { sinOscillate } from './utility';
+import { ResourceTracker } from '@scene/resourceTracker';
+import { sinOscillate } from '@scene/utility';
 
 export class Engine {
   scene: THREE.Scene;
